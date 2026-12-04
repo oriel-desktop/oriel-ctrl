@@ -3,6 +3,7 @@ name = "oriel-ctrl"
 version = "0.1.0"
 edition = "2024"
 description = "oriel's own socket, from the command line"
+license = "MIT"
 
 [dependencies]
 # What the command line says.
