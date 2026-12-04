@@ -1,0 +1,16 @@
+[package]
+name = "oriel-ctrl"
+version = "0.1.0"
+edition = "2024"
+description = "oriel's own socket, from the command line"
+
+[dependencies]
+# What the command line says.
+clap = { version = "4.6.7", features = ["derive"] }
+# Completions for fish and bash, from what the command line says.
+clap_complete = "4.6"
+# What oriel is asked, and what it answers.
+serde_json = "1"
+# Screenshots: oriel writes the raw pixels, which are made a PNG or JPEG
+# here.
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "pnm"] }
